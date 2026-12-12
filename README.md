@@ -1,6 +1,15 @@
 # bir
 
+![bir banner](assets/banner.svg)
+
 **Bir: Bulk Image Resizer. Simple, fast, native.**
+
+> [!NOTE]
+> This is a **preview version** of `bir`. The core resizing, format
+> conversion and watermarking features are stable and used in production,
+> but the CLI surface and some flags may still change before the 1.0
+> release. Found a bug or missing a feature? Please reach out to
+> [@egel](https://github.com/egel).
 
 [![Built with Rust](https://img.shields.io/badge/built%20with-Rust-orange?logo=rust)](https://www.rust-lang.org)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
